@@ -1,0 +1,42 @@
+# Compile of uart_tx.sv was successful.
+# Compile of tb_uart_tx.sv was successful.
+# 2 compiles, 0 failed with no errors.
+vsim work.tb_uart_tx
+# vsim work.tb_uart_tx 
+# Start time: 17:15:12 on Dec 15,2026
+# Loading sv_std.std
+# Loading work.tb_uart_tx
+# ** Error: (vsim-3037) Missing instance name in instantiation of 'uart_tx'.
+#    Time: 0 ps  Iteration: 0  Instance: /tb_uart_tx File: C:/Users/LENOVO/Desktop/ComTech_3rdYear/2nd SEM/Embedded Systems/Embedded_projs/UART/_testbench/tb_uart_tx.sv Line: 27
+# Error loading design
+# End time: 17:15:13 on Dec 15,2026, Elapsed time: 0:00:01
+# Errors: 1, Warnings: 9
+# Compile of uart_tx.sv was successful.
+# Compile of tb_uart_tx.sv was successful.
+# 2 compiles, 0 failed with no errors.
+vsim work.tb_uart_tx
+# vsim work.tb_uart_tx 
+# Start time: 17:17:15 on Dec 15,2026
+# Loading sv_std.std
+# Loading work.tb_uart_tx
+# Loading work.uart_tx
+# Loading work.baud_gen
+add wave -position end  sim:/tb_uart_tx/clk
+add wave -position end  sim:/tb_uart_tx/data_list
+add wave -position end  sim:/tb_uart_tx/rst_n
+add wave -position end  sim:/tb_uart_tx/rx_byte
+add wave -position end  sim:/tb_uart_tx/tx_busy
+add wave -position end  sim:/tb_uart_tx/tx_data
+add wave -position end  sim:/tb_uart_tx/tx_line
+add wave -position end  sim:/tb_uart_tx/tx_start
+run -all
+# Byte 1: tx_data = 0x41, tx_line = 0x41
+# Byte 2: tx_data = 0x55, tx_line = 0x55
+# Byte 3: tx_data = 0xa5, tx_line = 0xa5
+# Byte 4: tx_data = 0x00, tx_line = 0x00
+# Byte 5: tx_data = 0xff, tx_line = 0xff
+# ** Note: $stop    : C:/Users/LENOVO/Desktop/ComTech_3rdYear/2nd SEM/Embedded Systems/Embedded_projs/UART/_testbench/tb_uart_tx.sv(64)
+#    Time: 442730 ns  Iteration: 0  Instance: /tb_uart_tx
+# Break in Module tb_uart_tx at C:/Users/LENOVO/Desktop/ComTech_3rdYear/2nd SEM/Embedded Systems/Embedded_projs/UART/_testbench/tb_uart_tx.sv line 64
+# End time: 17:22:42 on Dec 15,2026, Elapsed time: 0:05:27
+# Errors: 0, Warnings: 2

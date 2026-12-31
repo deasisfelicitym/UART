@@ -1,0 +1,111 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/intelFPGA_lite/20.1
+vbaud_gen
+Z0 DXx6 sv_std 3 std 0 22 VYECXdT12H8WgbUP_5Y6:3
+!s110 1797325940
+!i10b 1
+!s100 ^Y<F7z=U]:I3_l7mf8zV:0
+Z1 !s11b Dg1SIo80bB@j0V0VzS_@n1
+I^bATDSl^;ladZCRV8W[jk2
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+S1
+Z3 dC:/Users/LENOVO/Desktop/ComTech_3rdYear/2nd SEM/Embedded Systems/Embedded_projs/UART
+w1797302757
+8C:/Users/LENOVO/Desktop/ComTech_3rdYear/2nd SEM/Embedded Systems/Embedded_projs/UART/baud_gen.sv
+FC:/Users/LENOVO/Desktop/ComTech_3rdYear/2nd SEM/Embedded Systems/Embedded_projs/UART/baud_gen.sv
+!i122 7
+L0 18 31
+Z4 OV;L;2020.1;71
+r1
+!s85 0
+31
+!s108 1797325940.000000
+!s107 C:/Users/LENOVO/Desktop/ComTech_3rdYear/2nd SEM/Embedded Systems/Embedded_projs/UART/baud_gen.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/LENOVO/Desktop/ComTech_3rdYear/2nd SEM/Embedded Systems/Embedded_projs/UART/baud_gen.sv|
+!i113 1
+Z5 o-work work -sv
+Z6 tCvgOpt 0
+vtb_baud_gen
+R0
+!s110 1797325941
+!i10b 1
+!s100 3X5QQomK7;Yjizn3:4IJO0
+R1
+Ifl9n@kEg:cnoU2J;K9LhQ3
+R2
+S1
+R3
+w1797306674
+8C:/Users/LENOVO/Desktop/ComTech_3rdYear/2nd SEM/Embedded Systems/Embedded_projs/UART/_testbench/tb_baud_gen.sv
+FC:/Users/LENOVO/Desktop/ComTech_3rdYear/2nd SEM/Embedded Systems/Embedded_projs/UART/_testbench/tb_baud_gen.sv
+!i122 8
+L0 4 39
+R4
+r1
+!s85 0
+31
+!s108 1797325941.000000
+!s107 C:/Users/LENOVO/Desktop/ComTech_3rdYear/2nd SEM/Embedded Systems/Embedded_projs/UART/_testbench/tb_baud_gen.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/LENOVO/Desktop/ComTech_3rdYear/2nd SEM/Embedded Systems/Embedded_projs/UART/_testbench/tb_baud_gen.sv|
+!i113 1
+R5
+R6
+vtb_uart_tx
+R0
+Z7 !s110 1797326225
+!i10b 1
+!s100 :c[5iJ01WLOL1H[3ODoaf3
+R1
+IE1J]Ne_Wl_LfglBkF4Y2X0
+R2
+S1
+R3
+w1797326222
+8C:/Users/LENOVO/Desktop/ComTech_3rdYear/2nd SEM/Embedded Systems/Embedded_projs/UART/_testbench/tb_uart_tx.sv
+FC:/Users/LENOVO/Desktop/ComTech_3rdYear/2nd SEM/Embedded Systems/Embedded_projs/UART/_testbench/tb_uart_tx.sv
+!i122 14
+L0 4 64
+R4
+r1
+!s85 0
+31
+Z8 !s108 1797326225.000000
+!s107 C:/Users/LENOVO/Desktop/ComTech_3rdYear/2nd SEM/Embedded Systems/Embedded_projs/UART/_testbench/tb_uart_tx.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/LENOVO/Desktop/ComTech_3rdYear/2nd SEM/Embedded Systems/Embedded_projs/UART/_testbench/tb_uart_tx.sv|
+!i113 1
+R5
+R6
+vuart_tx
+R0
+R7
+!i10b 1
+!s100 a7mzH0G[VRRZQZgS>6TTf0
+R1
+Id7VWc96Nd6=4S6JczA=3F1
+R2
+S1
+R3
+w1797319068
+8C:/Users/LENOVO/Desktop/ComTech_3rdYear/2nd SEM/Embedded Systems/Embedded_projs/UART/uart_tx.sv
+FC:/Users/LENOVO/Desktop/ComTech_3rdYear/2nd SEM/Embedded Systems/Embedded_projs/UART/uart_tx.sv
+!i122 13
+L0 16 72
+R4
+r1
+!s85 0
+31
+R8
+!s107 C:/Users/LENOVO/Desktop/ComTech_3rdYear/2nd SEM/Embedded Systems/Embedded_projs/UART/uart_tx.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/LENOVO/Desktop/ComTech_3rdYear/2nd SEM/Embedded Systems/Embedded_projs/UART/uart_tx.sv|
+!i113 1
+R5
+R6
